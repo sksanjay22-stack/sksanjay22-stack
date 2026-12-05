@@ -5,7 +5,7 @@
 
 # 👋 Hey, I'm SK SANJAY
 
-![Profile Photo](./assets/profile.webp)
+![Profile Photo](./assets/profile.webp.jpeg)
 
 ### Founder @ VETRIX SOLUTIONS CBE
 
