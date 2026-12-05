@@ -3,19 +3,19 @@
 <h1>SK SANJAY</h1>
 </div>
 
-# SK SANJAY
+# 👋 Hey, I'm SK SANJAY
+
+![Profile Photo](./assets/profile.webp)
 
 ### Founder @ VETRIX SOLUTIONS CBE
 
 **Web Developer | Digital Creator | Entrepreneur**
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Building+Digital+Experiences;Creating+Modern+Websites;Developing+Business+Solutions;Innovate.+Build.+Grow](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=500\&lines=Building+Digital+Experiences;Creating+Modern+Websites;Developing+Business+Solutions;Innovate.+Build.+Grow)." />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&width=500&lines=Building+Digital+Experiences;Creating+Modern+Websites;Innovate.+Build.+Grow.)
 
-\<a href="[https://www.linkedin.com/in/sk-sanjay-1427aa3a7](https://www.linkedin.com/in/sk-sanjay-1427aa3a7)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin)" /> \</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/sk-sanjay-1427aa3a7)
 
-\<a href="mailto\:sanjusanjay9725\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge\&logo=gmail)" /> \</a>
-
-\</div>
+[![Email](https://img.shields.io/badge/Email-Contact_Me-red?logo=gmail)](mailto:sanjusanjay9725@gmail.com)
 
 ---
 
