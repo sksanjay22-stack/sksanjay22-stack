@@ -1,6 +1,7 @@
-\<div align="center">
-
-\<img src="./assets/profile.webp" width="190" alt="SK SANJAY" />
+<div align="center">
+<img src="./assets/profile.webp" width="190">
+<h1>SK SANJAY</h1>
+</div>
 
 # SK SANJAY
 
