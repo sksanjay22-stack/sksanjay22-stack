@@ -42,17 +42,21 @@ An online Marvel Comics Store project.
 
 ## 📊 GITHUB ANALYTICS
 
-## 📊 GITHUB ANALYTICS
+### GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sksanjay22-stack&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sksanjay22-stack&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sksanjay22-stack&layout=compact&theme=tokyonight&hide_border=true)
+### Most Used Languages
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sksanjay22-stack&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sksanjay22-stack&layout=compact&theme=tokyonight)
+
+### Contribution Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sksanjay22-stack&theme=tokyonight)
 
 ## 📈 CONTRIBUTION ACTIVITY
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sksanjay22-stack&theme=tokyo-night&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sksanjay22-stack&theme=tokyo-night)
 
 ## 🤝 LET'S CONNECT
 
