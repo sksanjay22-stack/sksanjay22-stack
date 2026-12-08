@@ -56,29 +56,25 @@ An online Marvel Comics Store project.
 
 ## 📈 CONTRIBUTION ACTIVITY
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sksanjay22-stack&theme=tokyo-night)
+![GitHub Contributions](https://github-readme-activity-graph.vercel.app/graph?username=sksanjay22-stack&theme=tokyo-night&hide_border=true&area=true)
+
+---
 
 ## 🤝 LET'S CONNECT
 
-\<div align="center">
+Have an idea? Let's build something extraordinary!
 
-**Have an idea? Let's build something extraordinary!**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/sk-sanjay-1427aa3a7)
 
-[LinkedIn](https://www.linkedin.com/in/sk-sanjay-1427aa3a7) • [Email](mailto\:sanjusanjay9725@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-Contact_Me-red?logo=gmail)](mailto:sanjusanjay9725@gmail.com)
 
-### VETRIX SOLUTIONS CBE
-
-# INNOVATE. BUILD. GROW. 🚀
-
-\</div>
 ---
 
-<div align="center">
+## 🚀 VETRIX SOLUTIONS CBE
 
-# VETRIX SOLUTIONS CBE
+### INNOVATE. BUILD. GROW.
 
-### INNOVATE. BUILD. GROW. 🚀
+**Turning Ideas Into Digital Reality.**
 
-**Turning Ideas Into Digital Reality**
+⭐ Thanks for visiting my GitHub profile!
 
-</div>
