@@ -30,9 +30,9 @@ I'm **SK SANJAY**, Founder of **VETRIX SOLUTIONS CBE** and a passionate Web Deve
 
 ## ⚡ TECHNOLOGIES & TOOLS
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,python,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,python,git,github,vscode)" />
-\</div>
+## ⚡ TECHNOLOGIES & TOOLS
+
+![My Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,python,git,github,vscode)
 
 ## 🚀 FEATURED PROJECTS
 
@@ -54,6 +54,9 @@ An online Marvel Comics Store project.
 
 \</div>
 
+## 📈 MY CONTRIBUTION GRAPH
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sksanjay22-stack&theme=tokyo-night&hide_border=true)
 ## 🤝 LET'S CONNECT
 
 \<div align="center">
@@ -67,3 +70,14 @@ An online Marvel Comics Store project.
 # INNOVATE. BUILD. GROW. 🚀
 
 \</div>
+---
+
+<div align="center">
+
+# VETRIX SOLUTIONS CBE
+
+### INNOVATE. BUILD. GROW. 🚀
+
+**Turning Ideas Into Digital Reality**
+
+</div>
