@@ -30,8 +30,6 @@ I'm **SK SANJAY**, Founder of **VETRIX SOLUTIONS CBE** and a passionate Web Deve
 
 ## ⚡ TECHNOLOGIES & TOOLS
 
-## ⚡ TECHNOLOGIES & TOOLS
-
 ![My Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,python,git,github,vscode)
 
 ## 🚀 FEATURED PROJECTS
@@ -44,19 +42,18 @@ An online Marvel Comics Store project.
 
 ## 📊 GITHUB ANALYTICS
 
-\<div align="center">
+## 📊 GITHUB ANALYTICS
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=sksanjay22-stack&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sksanjay22-stack\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sksanjay22-stack&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img width="48%" src="[https://github-readme-streak-stats.herokuapp.com/?user=sksanjay22-stack&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=sksanjay22-stack\&theme=tokyonight\&hide_border=true)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sksanjay22-stack&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sksanjay22-stack&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sksanjay22-stack\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sksanjay22-stack&theme=tokyonight&hide_border=true)
 
-\</div>
+## 📈 CONTRIBUTION ACTIVITY
 
-## 📈 MY CONTRIBUTION GRAPH
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sksanjay22-stack&theme=tokyo-night&hide_border=true)
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sksanjay22-stack&theme=tokyo-night&hide_border=true)
 ## 🤝 LET'S CONNECT
 
 \<div align="center">
